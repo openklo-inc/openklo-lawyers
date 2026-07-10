@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenClaw для юристов — AI-ассистент правовой практики</title>
+<style>
+:root {
+  --bg: #0d1117;
+  --card: #161b22;
+  --border: #30363d;
+  --text: #e6edf3;
+  --muted: #8b949e;
+  --accent: #2f81f7;
+  --accent2: #238636;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+.hero {
+  text-align: center;
+  padding: 80px 20px 60px;
+  background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+  border-bottom: 1px solid var(--border);
+}
+.hero h1 { font-size: 2.4rem; margin-bottom: 16px; }
+.hero p { font-size: 1.15rem; color: var(--muted); max-width: 600px; margin: 0 auto 24px; }
+.badge {
+  display: inline-block;
+  background: rgba(47,129,247,0.15);
+  color: var(--accent);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 60px 0;
+}
+.feature {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.feature:hover { transform: translateY(-4px); border-color: var(--accent); }
+.feature .icon { font-size: 2rem; margin-bottom: 12px; }
+.feature h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.feature p { color: var(--muted); font-size: 0.95rem; }
+.scenario {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 40px;
+  margin: 40px 0;
+}
+.scenario h2 { margin-bottom: 20px; font-size: 1.4rem; }
+.scenario ol { padding-left: 20px; }
+.scenario li { margin-bottom: 10px; color: var(--muted); }
+.scenario li strong { color: var(--text); }
+.cta {
+  text-align: center;
+  padding: 60px 20px;
+  border-top: 1px solid var(--border);
+}
+.cta h2 { margin-bottom: 16px; }
+.cta a {
+  display: inline-block;
+  background: var(--accent2);
+  color: #fff;
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: background 0.2s;
+}
+.cta a:hover { background: #2ea043; }
+footer { text-align: center; padding: 30px; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+@media (max-width: 600px) {
+  .hero h1 { font-size: 1.7rem; }
+  .features { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="badge">⚖️ AI для юридической практики</div>
+  <h1>OpenClaw для юристов</h1>
+  <p>Личный AI-ассистент, который берёт на себя рутину: анализ документов, поиск прецедентов, работу с календарём и голосовые заметки — прямо в Telegram.</p>
+</div>
+
+<div class="container">
+  <div class="features">
+    <div class="feature">
+      <div class="icon">📄</div>
+      <h3>Анализ документов</h3>
+      <p>Загрузите договор, иск или постановление — OpenClaw выделит ключевые риски, сроки и обязательства. PDF, Word, сканы.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🔍</div>
+      <h3>Поиск прецедентов</h3>
+      <p>Быстрый поиск по судебной практике и актуальным изменениям в законодательстве — без открытия десятков вкладок.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🎤</div>
+      <h3>Голосовые заметки</h3>
+      <p>Надиктуйте в Telegram — OpenClaw расшифрует, структурирует и сохранит. Идеально для встреч и клиентских разборов.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">📅</div>
+      <h3>Календарь и напоминания</h3>
+      <p>Суды, дедлайны, встречи с клиентами — всё в одном месте. Напоминания прямо в Telegram, синхронизация с Google Calendar.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🧠</div>
+      <h3>Память по делам</h3>
+      <p>OpenClaw запоминает контекст каждого дела — участников, суммы, ключевые даты. Не нужно каждый раз объяснять заново.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🌐</div>
+      <h3>Браузер для ресёрча</h3>
+      <p>Автоматический сбор данных с сайтов судов, реестров и порталов. Скриншоты, выгрузки, анализ — без ручного кликанья.</p>
+    </div>
+  </div>
+
+  <div class="scenario">
+    <h2>Как это выглядит на практике</h2>
+    <ol>
+      <li><strong>Утро:</strong> OpenClaw присылает сводку дня — суды, дедлайны, непрочитанные документы.</li>
+      <li><strong>В течение дня:</strong> надиктовали голосом заметку по делу → получили структурированный текст. Скинули PDF договора → получили разбор рисков.</li>
+      <li><strong>Вечер:</strong> OpenClaw собрал итоги, обновил календарь и подготовил план на завтра.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="cta">
+  <h2>Попробуйте OpenClaw в своей практике</h2>
+  <p style="color: var(--muted); margin-bottom: 24px;">Начните бесплатно — первые 14 дней без оплаты.</p>
+  <a href="https://openklo.ai">Начать →</a>
+</div>
+
+<footer>
+  OpenClaw · OpenKlo · 2026<br>
+  AI-ассистент для юристов, работающий 24/7 в вашем Telegram
+</footer>
+
+</body>
+</html>
